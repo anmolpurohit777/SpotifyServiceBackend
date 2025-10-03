@@ -55,7 +55,10 @@ def recommend_songs(emotion: str):
     return {"emotion": emotion, "genre": genre, "songs": songs}
 
 # app/services/recommendation_service.py (or wherever you placed it)
-# uvicorn app.main:app --reload
+# . venv/Scripts/activate
+# uvicorn app.main:app --reload 
+# http://127.0.0.1:8000/recommend?emotion=happy
+
 # def recommend_songs(emotion: str):
 #     # Mock emotion-to-genre mapping
 #     emotion_genre_map = {
