@@ -9,7 +9,7 @@ app = FastAPI(title="Emotion to Music API")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],      
-    allow_credentials=True,
+    allow_credentials=False,
     allow_methods=["*"],            # allow all methods (GET, POST, etc.)
     allow_headers=["*"],            # allow all headers
 )
